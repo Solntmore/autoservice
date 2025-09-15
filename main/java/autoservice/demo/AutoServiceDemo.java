@@ -79,9 +79,8 @@ public class AutoServiceDemo {
             System.out.println("=".repeat(80));
             
             printMaintenanceReport();
-            
-        } finally {
-            autoService.closeEntityManager();
+        } catch (RuntimeException exception) {
+            exception.printStackTrace();
         }
     }
     
